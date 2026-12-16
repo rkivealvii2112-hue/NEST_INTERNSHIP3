@@ -1,0 +1,34 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-LGKWMGKE.js", {"importedNames":["Product"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-ZH4PKA4A.js");
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http.mjs", {"importedNames":["provideHttpClient"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http-testing.mjs", {"importedNames":["provideHttpClientTesting"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+
+
+
+// src/app/product/product.spec.ts
+
+
+
+describe("Product", () => {
+	let component;
+	let fixture;
+	beforeEach(async () => {
+		await __vite_ssr_import_5__.TestBed.configureTestingModule({
+			imports: [__vite_ssr_import_0__.Product],
+			providers: [(0,__vite_ssr_import_3__.provideHttpClient)(), (0,__vite_ssr_import_4__.provideHttpClientTesting)()]
+		}).compileComponents();
+		fixture = __vite_ssr_import_5__.TestBed.createComponent((0,__vite_ssr_import_0__.Product));
+		component = fixture.componentInstance;
+		await fixture.whenStable();
+	});
+	it("should create", () => {
+		expect(component).toBeTruthy();
+	});
+});
+//# debugId=a5ac0e8c-ca94-5f8d-a599-9da7098540f5
+//# sourceMappingURL=spec-app-product-product.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXkzL3Byb2ovc3JjL2FwcC9wcm9kdWN0L3Byb2R1Y3Quc3BlYy50cyIseyJ1cmxzIjoiNSIsImlkcyI6IjYifSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiLCIxMiJdLFtdLFsiNyIsIjgiLCI5IiwiMTAiLCIxMSIsIjEyIl0se30sIi9jaHVuay1MR0tXTUdLRS5qcyIsIi9jaHVuay1aSDRQS0E0QS5qcyIsIi9jaHVuay1DR1pCVjZCRC5qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29tbW9uL2Zlc20yMDIyL2h0dHAubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb21tb24vZmVzbTIwMjIvaHR0cC10ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi90ZXN0aW5nLm1qcyJd
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;;;AAAA;AACA;AACA;;;;;;;;AAGA,SAAS,iBAAiB;CACxB,IAAI;CACJ,IAAI;CAEJ,WAAW,YAAY;EACrB,MAAM,8BAAQ,uBAAuB;GACnC,SAAS,CAAC,6BAAO;GACjB,WAAW,CAAC,6CAAkB,EAAG,oDAA0B;EAC7D,CAAC,EAAE,kBAAkB;EAErB,UAAU,8BAAQ,mBAAgB,8BAAO;EACzC,YAAY,QAAQ;EACpB,MAAM,QAAQ,WAAW;CAC3B,CAAC;CAED,GAAG,uBAAuB;EACxB,OAAO,SAAS,EAAE,WAAW;CAC/B,CAAC;AACH,CAAC","names":[],"ignoreList":[],"sources":["product.spec.ts"],"sourcesContent":["import { provideHttpClient } from '@angular/common/http';\nimport { provideHttpClientTesting } from '@angular/common/http/testing';\nimport { ComponentFixture, TestBed } from '@angular/core/testing';\nimport { Product } from './product';\n\ndescribe('Product', () => {\n  let component: Product;\n  let fixture: ComponentFixture<Product>;\n\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [Product],\n      providers: [provideHttpClient(), provideHttpClientTesting()],\n    }).compileComponents();\n\n    fixture = TestBed.createComponent(Product);\n    component = fixture.componentInstance;\n    await fixture.whenStable();\n  });\n\n  it('should create', () => {\n    expect(component).toBeTruthy();\n  });\n});\n"],"file":"/src/app/product/product.spec.ts"}

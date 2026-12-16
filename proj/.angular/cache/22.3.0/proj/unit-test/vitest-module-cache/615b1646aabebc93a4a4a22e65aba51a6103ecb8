@@ -1,0 +1,84 @@
+__vite_ssr_exportName__("Product", () => { try { return Product } catch {} });
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-ZH4PKA4A.js", {"importedNames":["Api"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","signal"]});
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+
+// src/app/product/product.ts
+
+
+var _forTrack0 = ($index, $item) => $item.id;
+function Product_For_3_Template(rf, ctx) {
+  if (rf & 1) {
+    __vite_ssr_import_2__.\u0275\u0275domElementStart(0, "div", 2)(1, "div", 3);
+    __vite_ssr_import_2__.\u0275\u0275domElement(2, "img", 4);
+    __vite_ssr_import_2__.\u0275\u0275domElementStart(3, "div", 5)(4, "h5", 6);
+    __vite_ssr_import_2__.\u0275\u0275text(5);
+    __vite_ssr_import_2__.\u0275\u0275domElementEnd();
+    __vite_ssr_import_2__.\u0275\u0275domElementStart(6, "p", 7);
+    __vite_ssr_import_2__.\u0275\u0275text(7);
+    __vite_ssr_import_2__.\u0275\u0275domElementEnd();
+    __vite_ssr_import_2__.\u0275\u0275domElementStart(8, "p", 8);
+    __vite_ssr_import_2__.\u0275\u0275text(9);
+    __vite_ssr_import_2__.\u0275\u0275domElementEnd()()()();
+  };
+  if (rf & 2) {
+    const item_r1 = ctx.$implicit;
+    __vite_ssr_import_2__.\u0275\u0275advance(2);
+    __vite_ssr_import_2__.\u0275\u0275domProperty("src", item_r1.image)("alt", item_r1.title);
+    __vite_ssr_import_2__.\u0275\u0275advance(3);
+    __vite_ssr_import_2__.\u0275\u0275textInterpolate(item_r1.title);
+    __vite_ssr_import_2__.\u0275\u0275advance(2);
+    __vite_ssr_import_2__.\u0275\u0275textInterpolate(item_r1.description);
+    __vite_ssr_import_2__.\u0275\u0275advance(2);
+    __vite_ssr_import_2__.\u0275\u0275textInterpolate1("$", item_r1.price);
+  }
+}
+var Product = class _Product {
+  constructor(apiService) {
+    this.apiService = apiService;
+  }
+  apiService;
+  cards = (0,__vite_ssr_import_1__.signal)(
+    [],
+    ...ngDevMode ? [{ debugName: "cards" }] : (
+      /* istanbul ignore next */
+      []
+    )
+  );
+  ngOnInit() {
+    this.apiService.getProducts().subscribe((res) => {
+      this.cards.set(res);
+    });
+  }
+  static \u0275fac = function Product_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _Product)(__vite_ssr_import_2__.\u0275\u0275directiveInject((0,__vite_ssr_import_0__.Api)));
+  };
+  static \u0275cmp = /* @__PURE__ */ __vite_ssr_import_2__.\u0275\u0275defineComponent({ type: _Product, selectors: [["app-product"]], decls: 4, vars: 0, consts: [[1, "container", "my-5"], [1, "row", "row-cols-1", "row-cols-sm-2", "row-cols-md-3", "row-cols-lg-4", "g-4"], [1, "col"], [1, "card", "h-100"], [1, "card-img-top", "p-3", 3, "src", "alt"], [1, "card-body", "d-flex", "flex-column"], [1, "card-title"], [1, "card-text", "text-muted", "small"], [1, "fw-bold", "mt-auto", "mb-0"]], template: function Product_Template(rf, ctx) {
+    if (rf & 1) {
+      __vite_ssr_import_2__.\u0275\u0275domElementStart(0, "div", 0)(1, "div", 1);
+      __vite_ssr_import_2__.\u0275\u0275repeaterCreate(2, Product_For_3_Template, 10, 5, "div", 2, _forTrack0);
+      __vite_ssr_import_2__.\u0275\u0275domElementEnd()();
+    };
+    if (rf & 2) {
+      __vite_ssr_import_2__.\u0275\u0275advance(2);
+      __vite_ssr_import_2__.\u0275\u0275repeater(ctx.cards());
+    }
+  }, styles: ["\n.card-img-top[_ngcontent-%COMP%] {\n  height: 200px;\n  object-fit: contain;\n}\n.card-text[_ngcontent-%COMP%] {\n  display: -webkit-box;\n  -webkit-line-clamp: 3;\n  -webkit-box-orient: vertical;\n  overflow: hidden;\n}"] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_2__.\u0275setClassMetadata(Product, [{
+    type: __vite_ssr_import_1__.Component,
+    args: [{ imports: [], selector: "app-product", template: '<div class="container my-5">\n  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">\n    @for (item of cards(); track item.id) {\n      <div class="col">\n        <div class="card h-100">\n          <img [src]="item.image" class="card-img-top p-3" [alt]="item.title" />\n          <div class="card-body d-flex flex-column">\n            <h5 class="card-title">{{ item.title }}</h5>\n            <p class="card-text text-muted small">{{ item.description }}</p>\n            <p class="fw-bold mt-auto mb-0">${{ item.price }}</p>\n          </div>\n        </div>\n      </div>\n    }\n  </div>\n</div>\n', styles: ["/* src/app/product/product.css */\n.card-img-top {\n  height: 200px;\n  object-fit: contain;\n}\n.card-text {\n  display: -webkit-box;\n  -webkit-line-clamp: 3;\n  -webkit-box-orient: vertical;\n  overflow: hidden;\n}\n"] }]
+  }], () => [{ type: __vite_ssr_import_0__.Api }], null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_2__.\u0275setClassDebugInfo(Product, { className: "Product", filePath: "src/app/product/product.ts", lineNumber: 10 });
+})();
+
+
+//# debugId=45fceb5c-7aaf-5e4b-b819-aaa2f3bed898
+//# sourceMappingURL=chunk-LGKWMGKE.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXkzL3Byb2ovY2h1bmstTEdLV01HS0UuanMiLHsidXJscyI6IjUiLCJpZHMiOiI2In0sWyI3IiwiOCJdLFtdLFsiNyIsIjgiXSx7fSwiL2NodW5rLVpINFBLQTRBLmpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb3JlL2Zlc20yMDIyL2NvcmUubWpzIl0=
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;;AAAA;;;;;;;;;;ACGM,mEAAiB;AAEb;AACA,mEAA0C;AACjB;AAAgB;AACvC;AAAsC;AAAsB;AAC5D;AAAgC;AAAiB,sDAAI,EACjD,EACF;;;;AANC;AAAA,wEAAkB;AAEE;AAAA;AACe;AAAA;AACN;AAAA;;;ADAtC,IAAO,UAAP,MAAO,SAAyB;EAGpC,YAAoB,YAAe;AAAf;EAAkB;EAAlB;EAFpB,QAAQ;AAAA,IAAc;;;;;;EAItB,WAAQ;AACN,SAAK,WAAW,YAAW,EAAG,UAAU,CAAC,QAAO;AAC9C,WAAK,MAAM,IAAI,GAAG;IACpB,CAAC;EACH;;qCATW,UAAO;EAAA;+FAAP,UAAO;AAAA;ACTpB,qEAA4B;AAExB;AAYF,wDAAM;;;AAZJ;AAAA,4DAAO;;;;;kGDOE,SAAO;UANnB;sBACU,IAAE,UACD,eAAa;;;;mGAIZ,SAAO;AAAA","names":[],"ignoreList":[],"sources":["src/app/product/product.ts","src/app/product/product.html"],"sourcesContent":["import { Component, OnInit, signal } from '@angular/core';\nimport { Api } from '../api';\n\n@Component({\n  imports: [],\n  selector: 'app-product',\n  styleUrl: './product.css',\n  templateUrl: './product.html',\n})\nexport class Product implements OnInit {\n  cards = signal<any[]>([]);\n\n  constructor(private apiService: Api) {}\n\n  ngOnInit() {\n    this.apiService.getProducts().subscribe((res) => {\n      this.cards.set(res);\n    });\n  }\n}\n","<div class=\"container my-5\">\n  <div class=\"row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4\">\n    @for (item of cards(); track item.id) {\n      <div class=\"col\">\n        <div class=\"card h-100\">\n          <img [src]=\"item.image\" class=\"card-img-top p-3\" [alt]=\"item.title\" />\n          <div class=\"card-body d-flex flex-column\">\n            <h5 class=\"card-title\">{{ item.title }}</h5>\n            <p class=\"card-text text-muted small\">{{ item.description }}</p>\n            <p class=\"fw-bold mt-auto mb-0\">${{ item.price }}</p>\n          </div>\n        </div>\n      </div>\n    }\n  </div>\n</div>\n"],"file":"/chunk-LGKWMGKE.js"}

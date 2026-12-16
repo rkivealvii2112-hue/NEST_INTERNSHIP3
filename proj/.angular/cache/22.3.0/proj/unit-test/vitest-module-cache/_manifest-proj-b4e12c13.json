@@ -1,0 +1,32 @@
+{
+  "name": "proj",
+  "root": "C:/Users/alvin/Desktop/nest/day3/proj",
+  "modules": {
+    "client": {
+      "/init-compiler.js": "a18bf9d6c0074dca69d4e6160752e539ddd1d24d",
+      "/init-testbed.js": "9003a58096fb4ff5faaed4a2915d04df8e286b86",
+      "/chunk-CGZBV6BD.js": "f23a7c290ea98a6aaae8f478f3447a678dbf662d",
+      "/vitest-mock-patch.js": "627317465a8418d52586b13e494e406154937913",
+      "/src/app/carousel/carousel.spec.ts": "37fd7ffb640767c6795aceadf35c82a920c0b08f",
+      "/src/app/app.spec.ts": "66a1f410f8aaa9ae8db08fc32719e14b0d5844c1",
+      "/chunk-3WRN2FCE.js": "b74da89421f3e0fd3ecc15e9774470ced753988d",
+      "/src/app/product/product.spec.ts": "1d235d0a84a458370866502c90e0cfc84234ea06",
+      "/chunk-63FBLIZY.js": "4b64ab4470c4e891e1c72d8166c944aacc62cc6a",
+      "/src/app/api.spec.ts": "2337ffc234a096a36d9251acf705e4e4f5101c9c",
+      "/chunk-LGKWMGKE.js": "615b1646aabebc93a4a4a22e65aba51a6103ecb8",
+      "/chunk-ZH4PKA4A.js": "d449b5e2f83072663ce85de55ea85fdb8882d10a"
+    }
+  },
+  "externalized": {
+    "client": {
+      "/node_modules/@angular/compiler/fesm2022/compiler.mjs": "C:/Users/alvin/Desktop/nest/day3/proj/node_modules/@angular/compiler/fesm2022/compiler.mjs",
+      "/node_modules/@angular/core/fesm2022/core.mjs": "C:/Users/alvin/Desktop/nest/day3/proj/node_modules/@angular/core/fesm2022/core.mjs",
+      "/node_modules/@angular/core/fesm2022/testing.mjs": "C:/Users/alvin/Desktop/nest/day3/proj/node_modules/@angular/core/fesm2022/testing.mjs",
+      "/node_modules/@angular/platform-browser/fesm2022/testing.mjs": "C:/Users/alvin/Desktop/nest/day3/proj/node_modules/@angular/platform-browser/fesm2022/testing.mjs",
+      "/node_modules/@angular/common/fesm2022/common.mjs": "C:/Users/alvin/Desktop/nest/day3/proj/node_modules/@angular/common/fesm2022/common.mjs",
+      "/node_modules/@angular/router/fesm2022/router.mjs": "C:/Users/alvin/Desktop/nest/day3/proj/node_modules/@angular/router/fesm2022/router.mjs",
+      "/node_modules/@angular/common/fesm2022/http.mjs": "C:/Users/alvin/Desktop/nest/day3/proj/node_modules/@angular/common/fesm2022/http.mjs",
+      "/node_modules/@angular/common/fesm2022/http-testing.mjs": "C:/Users/alvin/Desktop/nest/day3/proj/node_modules/@angular/common/fesm2022/http-testing.mjs"
+    }
+  }
+}

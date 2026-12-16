@@ -1,0 +1,36 @@
+__vite_ssr_exportName__("Product", () => { try { return Product } catch {} });
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+// src/app/product/product.ts
+
+
+var Product = class _Product {
+  static \u0275fac = function Product_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _Product)();
+  };
+  static \u0275cmp = /* @__PURE__ */ __vite_ssr_import_1__.\u0275\u0275defineComponent({ type: _Product, selectors: [["app-product"]], decls: 6, vars: 0, consts: [[1, "container", "my-5"], [1, "card", 2, "width", "18rem"], ["src", "https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735", "alt", "Avengers Doomsday", 1, "card-img-top"], [1, "card-body"], [1, "card-text"]], template: function Product_Template(rf, ctx) {
+    if (rf & 1) {
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(0, "div", 0)(1, "div", 1);
+      __vite_ssr_import_1__.\u0275\u0275domElement(2, "img", 2);
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(3, "div", 3)(4, "p", 4);
+      __vite_ssr_import_1__.\u0275\u0275text(5, "Doomsday is releasing soon!");
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd()()()();
+    }
+  }, encapsulation: 2 });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_1__.\u0275setClassMetadata(Product, [{
+    type: __vite_ssr_import_0__.Component,
+    args: [{ imports: [], selector: "app-product", template: '<div class="container my-5">\n  <div class="card" style="width: 18rem;">\n    <img src="https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735" class="card-img-top" alt="Avengers Doomsday">\n    <div class="card-body">\n      <p class="card-text">Doomsday is releasing soon!</p>\n    </div>\n  </div>\n</div>\n', styles: ["/* src/app/product/product.css */\n"] }]
+  }], null, null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_1__.\u0275setClassDebugInfo(Product, { className: "Product", filePath: "src/app/product/product.ts", lineNumber: 9 });
+})();
+
+
+//# debugId=4cc06f60-da0e-5de2-a733-8bdb1661bb19
+//# sourceMappingURL=chunk-63FBLIZY.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXkzL3Byb2ovY2h1bmstNjNGQkxJWlkuanMiLHsidXJscyI6IjUiLCJpZHMiOiI2In0sWyI3Il0sW10sWyI3Il0se30sIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi9jb3JlLm1qcyJd
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;AAAA;;;;;AAQM,IAAO,UAAP,MAAO,SAAO;;qCAAP,UAAO;EAAA;+FAAP,UAAO;AAAA;ACRpB,qEAA4B;AAExB;AACA,qEAAuB;AACA;AAA2B,wDAAI,EAChD,EACF;;;;;kGDEK,SAAO;UANnB;sBACU,IAAE,UACD,eAAa;;;;mGAIZ,SAAO;AAAA","names":[],"ignoreList":[],"sources":["src/app/product/product.ts","src/app/product/product.html"],"sourcesContent":["import { Component } from '@angular/core';\n\n@Component({\n  imports: [],\n  selector: 'app-product',\n  styleUrl: './product.css',\n  templateUrl: './product.html',\n})\nexport class Product {}\n","<div class=\"container my-5\">\n  <div class=\"card\" style=\"width: 18rem;\">\n    <img src=\"https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735\" class=\"card-img-top\" alt=\"Avengers Doomsday\">\n    <div class=\"card-body\">\n      <p class=\"card-text\">Doomsday is releasing soon!</p>\n    </div>\n  </div>\n</div>\n"],"file":"/chunk-63FBLIZY.js"}

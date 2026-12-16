@@ -1,0 +1,56 @@
+__vite_ssr_exportName__("Carousel", () => { try { return Carousel } catch {} });
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+// src/app/carousel/carousel.ts
+
+
+var Carousel = class _Carousel {
+  static \u0275fac = function Carousel_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _Carousel)();
+  };
+  static \u0275cmp = /* @__PURE__ */ __vite_ssr_import_1__.\u0275\u0275defineComponent({ type: _Carousel, selectors: [["app-carousel"]], decls: 23, vars: 0, consts: [["id", "carouselExampleIndicators", "data-bs-ride", "carousel", 1, "carousel", "slide", "shadow", "rounded", "overflow-hidden"], [1, "carousel-indicators"], ["type", "button", "data-bs-target", "#carouselExampleIndicators", "data-bs-slide-to", "0", "aria-current", "true", "aria-label", "Slide 1", 1, "active"], ["type", "button", "data-bs-target", "#carouselExampleIndicators", "data-bs-slide-to", "1", "aria-label", "Slide 2"], ["type", "button", "data-bs-target", "#carouselExampleIndicators", "data-bs-slide-to", "2", "aria-label", "Slide 3"], ["type", "button", "data-bs-target", "#carouselExampleIndicators", "data-bs-slide-to", "3", "aria-label", "Slide 4"], [1, "carousel-inner"], [1, "carousel-item", "active"], ["src", "p1.png", "alt", "Web and Mobile Development", 1, "d-block", "w-100"], [1, "carousel-item"], ["src", "p2.png", "alt", "UI/UX Design", 1, "d-block", "w-100"], ["src", "p3.png", "alt", "Cloud Infrastructure", 1, "d-block", "w-100"], ["src", "p4.png", "alt", "Workflow Automation", 1, "d-block", "w-100"], ["type", "button", "data-bs-target", "#carouselExampleIndicators", "data-bs-slide", "prev", 1, "carousel-control-prev"], ["aria-hidden", "true", 1, "carousel-control-prev-icon"], [1, "visually-hidden"], ["type", "button", "data-bs-target", "#carouselExampleIndicators", "data-bs-slide", "next", 1, "carousel-control-next"], ["aria-hidden", "true", 1, "carousel-control-next-icon"]], template: function Carousel_Template(rf, ctx) {
+    if (rf & 1) {
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(0, "div", 0)(1, "div", 1);
+      __vite_ssr_import_1__.\u0275\u0275domElement(2, "button", 2)(3, "button", 3)(4, "button", 4)(5, "button", 5);
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd();
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(6, "div", 6)(7, "div", 7);
+      __vite_ssr_import_1__.\u0275\u0275domElement(8, "img", 8);
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd();
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(9, "div", 9);
+      __vite_ssr_import_1__.\u0275\u0275domElement(10, "img", 10);
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd();
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(11, "div", 9);
+      __vite_ssr_import_1__.\u0275\u0275domElement(12, "img", 11);
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd();
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(13, "div", 9);
+      __vite_ssr_import_1__.\u0275\u0275domElement(14, "img", 12);
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd()();
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(15, "button", 13);
+      __vite_ssr_import_1__.\u0275\u0275domElement(16, "span", 14);
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(17, "span", 15);
+      __vite_ssr_import_1__.\u0275\u0275text(18, "Previous");
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd()();
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(19, "button", 16);
+      __vite_ssr_import_1__.\u0275\u0275domElement(20, "span", 17);
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(21, "span", 15);
+      __vite_ssr_import_1__.\u0275\u0275text(22, "Next");
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd()()();
+    }
+  }, styles: ["\n.carousel-item[_ngcontent-%COMP%]   img[_ngcontent-%COMP%] {\n  height: 360px;\n  object-fit: cover;\n}"] });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_1__.\u0275setClassMetadata(Carousel, [{
+    type: __vite_ssr_import_0__.Component,
+    args: [{ imports: [], selector: "app-carousel", template: '<div\n  id="carouselExampleIndicators"\n  class="carousel slide shadow rounded overflow-hidden"\n  data-bs-ride="carousel"\n>\n  <div class="carousel-indicators">\n    <button\n      type="button"\n      data-bs-target="#carouselExampleIndicators"\n      data-bs-slide-to="0"\n      class="active"\n      aria-current="true"\n      aria-label="Slide 1"\n    ></button>\n    <button\n      type="button"\n      data-bs-target="#carouselExampleIndicators"\n      data-bs-slide-to="1"\n      aria-label="Slide 2"\n    ></button>\n    <button\n      type="button"\n      data-bs-target="#carouselExampleIndicators"\n      data-bs-slide-to="2"\n      aria-label="Slide 3"\n    ></button>\n    <button\n      type="button"\n      data-bs-target="#carouselExampleIndicators"\n      data-bs-slide-to="3"\n      aria-label="Slide 4"\n    ></button>\n  </div>\n  <div class="carousel-inner">\n    <div class="carousel-item active">\n      <img src="p1.png" class="d-block w-100" alt="Web and Mobile Development" />\n    </div>\n    <div class="carousel-item">\n      <img src="p2.png" class="d-block w-100" alt="UI/UX Design" />\n    </div>\n    <div class="carousel-item">\n      <img src="p3.png" class="d-block w-100" alt="Cloud Infrastructure" />\n    </div>\n    <div class="carousel-item">\n      <img src="p4.png" class="d-block w-100" alt="Workflow Automation" />\n    </div>\n  </div>\n  <button\n    class="carousel-control-prev"\n    type="button"\n    data-bs-target="#carouselExampleIndicators"\n    data-bs-slide="prev"\n  >\n    <span class="carousel-control-prev-icon" aria-hidden="true"></span>\n    <span class="visually-hidden">Previous</span>\n  </button>\n  <button\n    class="carousel-control-next"\n    type="button"\n    data-bs-target="#carouselExampleIndicators"\n    data-bs-slide="next"\n  >\n    <span class="carousel-control-next-icon" aria-hidden="true"></span>\n    <span class="visually-hidden">Next</span>\n  </button>\n</div>\n', styles: ["/* src/app/carousel/carousel.css */\n.carousel-item img {\n  height: 360px;\n  object-fit: cover;\n}\n"] }]
+  }], null, null);
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_1__.\u0275setClassDebugInfo(Carousel, { className: "Carousel", filePath: "src/app/carousel/carousel.ts", lineNumber: 9 });
+})();
+
+
+//# debugId=a27db4d0-f25c-518a-9865-efaae674d3ab
+//# sourceMappingURL=chunk-3WRN2FCE.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXkzL3Byb2ovY2h1bmstM1dSTjJGQ0UuanMiLHsidXJscyI6IjUiLCJpZHMiOiI2In0sWyI3Il0sW10sWyI3Il0se30sIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi9jb3JlLm1qcyJd
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;AAAA;;;;;AAQM,IAAO,WAAP,MAAO,UAAQ;;qCAAR,WAAQ;EAAA;+FAAR,WAAQ;AAAA;ACRrB,qEAIC;AAEG,mEAOU,gBAMA,gBAMA;AAOZ;AACA,qEAA4B;AAExB;AACF;AACA;AACE;AACF;AACA;AACE;AACF;AACA;AACE;AACF,wDAAM;AAER;AAME;AACA;AAA8B;AAAQ,wDAAO;AAE/C;AAME;AACA;AAA8B;AAAI,wDAAO,EAClC;;;;;kGDxDE,UAAQ;UANpB;sBACU,IAAE,UACD,gBAAc;;;;mGAIb,UAAQ;AAAA","names":[],"ignoreList":[],"sources":["src/app/carousel/carousel.ts","src/app/carousel/carousel.html"],"sourcesContent":["import { Component } from '@angular/core';\n\n@Component({\n  imports: [],\n  selector: 'app-carousel',\n  styleUrl: './carousel.css',\n  templateUrl: './carousel.html',\n})\nexport class Carousel {}\n","<div\n  id=\"carouselExampleIndicators\"\n  class=\"carousel slide shadow rounded overflow-hidden\"\n  data-bs-ride=\"carousel\"\n>\n  <div class=\"carousel-indicators\">\n    <button\n      type=\"button\"\n      data-bs-target=\"#carouselExampleIndicators\"\n      data-bs-slide-to=\"0\"\n      class=\"active\"\n      aria-current=\"true\"\n      aria-label=\"Slide 1\"\n    ></button>\n    <button\n      type=\"button\"\n      data-bs-target=\"#carouselExampleIndicators\"\n      data-bs-slide-to=\"1\"\n      aria-label=\"Slide 2\"\n    ></button>\n    <button\n      type=\"button\"\n      data-bs-target=\"#carouselExampleIndicators\"\n      data-bs-slide-to=\"2\"\n      aria-label=\"Slide 3\"\n    ></button>\n    <button\n      type=\"button\"\n      data-bs-target=\"#carouselExampleIndicators\"\n      data-bs-slide-to=\"3\"\n      aria-label=\"Slide 4\"\n    ></button>\n  </div>\n  <div class=\"carousel-inner\">\n    <div class=\"carousel-item active\">\n      <img src=\"p1.png\" class=\"d-block w-100\" alt=\"Web and Mobile Development\" />\n    </div>\n    <div class=\"carousel-item\">\n      <img src=\"p2.png\" class=\"d-block w-100\" alt=\"UI/UX Design\" />\n    </div>\n    <div class=\"carousel-item\">\n      <img src=\"p3.png\" class=\"d-block w-100\" alt=\"Cloud Infrastructure\" />\n    </div>\n    <div class=\"carousel-item\">\n      <img src=\"p4.png\" class=\"d-block w-100\" alt=\"Workflow Automation\" />\n    </div>\n  </div>\n  <button\n    class=\"carousel-control-prev\"\n    type=\"button\"\n    data-bs-target=\"#carouselExampleIndicators\"\n    data-bs-slide=\"prev\"\n  >\n    <span class=\"carousel-control-prev-icon\" aria-hidden=\"true\"></span>\n    <span class=\"visually-hidden\">Previous</span>\n  </button>\n  <button\n    class=\"carousel-control-next\"\n    type=\"button\"\n    data-bs-target=\"#carouselExampleIndicators\"\n    data-bs-slide=\"next\"\n  >\n    <span class=\"carousel-control-next-icon\" aria-hidden=\"true\"></span>\n    <span class=\"visually-hidden\">Next</span>\n  </button>\n</div>\n"],"file":"/chunk-3WRN2FCE.js"}

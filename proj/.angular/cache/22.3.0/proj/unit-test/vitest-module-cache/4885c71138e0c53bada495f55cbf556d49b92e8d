@@ -1,0 +1,741 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-3WRN2FCE.js", {"importedNames":["Carousel"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["provideRouter"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","signal"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_6__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterLink"]});
+const __vite_ssr_import_7__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+const __vite_ssr_import_8__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_9__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+const __vite_ssr_import_10__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_11__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+const __vite_ssr_import_12__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_13__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+const __vite_ssr_import_14__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_15__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+const __vite_ssr_import_16__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+
+// src/app/app.spec.ts
+
+
+// src/app/app.ts
+
+// src/app/navbar/navbar.ts
+
+
+
+var Navbar = class _Navbar {
+	static ɵfac = function Navbar_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _Navbar)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_7__.ɵɵdefineComponent({
+		type: _Navbar,
+		selectors: [["app-navbar"]],
+		decls: 17,
+		vars: 0,
+		consts: [
+			[
+				1,
+				"navbar",
+				"navbar-expand-lg",
+				"bg-body-tertiary"
+			],
+			[1, "container-fluid"],
+			[
+				"routerLink",
+				"/",
+				"fragment",
+				"home",
+				1,
+				"navbar-brand"
+			],
+			[
+				"type",
+				"button",
+				"data-bs-toggle",
+				"collapse",
+				"data-bs-target",
+				"#navbarNav",
+				"aria-controls",
+				"navbarNav",
+				"aria-expanded",
+				"false",
+				"aria-label",
+				"Toggle navigation",
+				1,
+				"navbar-toggler"
+			],
+			[1, "navbar-toggler-icon"],
+			[
+				"id",
+				"navbarNav",
+				1,
+				"collapse",
+				"navbar-collapse"
+			],
+			[
+				1,
+				"navbar-nav",
+				"me-auto",
+				"mb-2",
+				"mb-lg-0"
+			],
+			[1, "nav-item"],
+			[
+				"routerLink",
+				"/",
+				"fragment",
+				"home",
+				1,
+				"nav-link",
+				"active"
+			],
+			[
+				"routerLink",
+				"/",
+				"fragment",
+				"about",
+				1,
+				"nav-link"
+			],
+			[
+				"routerLink",
+				"/",
+				"fragment",
+				"contact",
+				1,
+				"nav-link"
+			]
+		],
+		template: function Navbar_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_7__.ɵɵelementStart(0, "nav", 0)(1, "div", 1)(2, "a", 2);
+				__vite_ssr_import_7__.ɵɵtext(3, "Nexora Digital");
+				__vite_ssr_import_7__.ɵɵelementEnd();
+				__vite_ssr_import_7__.ɵɵelementStart(4, "button", 3);
+				__vite_ssr_import_7__.ɵɵelement(5, "span", 4);
+				__vite_ssr_import_7__.ɵɵelementEnd();
+				__vite_ssr_import_7__.ɵɵelementStart(6, "div", 5)(7, "ul", 6)(8, "li", 7)(9, "a", 8);
+				__vite_ssr_import_7__.ɵɵtext(10, "Home");
+				__vite_ssr_import_7__.ɵɵelementEnd()();
+				__vite_ssr_import_7__.ɵɵelementStart(11, "li", 7)(12, "a", 9);
+				__vite_ssr_import_7__.ɵɵtext(13, "About Us");
+				__vite_ssr_import_7__.ɵɵelementEnd()();
+				__vite_ssr_import_7__.ɵɵelementStart(14, "li", 7)(15, "a", 10);
+				__vite_ssr_import_7__.ɵɵtext(16, "Contact Us");
+				__vite_ssr_import_7__.ɵɵelementEnd()()()()()();
+			}
+		},
+		dependencies: [__vite_ssr_import_6__.RouterLink],
+		encapsulation: 2
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_7__.ɵsetClassMetadata(Navbar, [{
+		type: __vite_ssr_import_5__.Component,
+		args: [{
+			imports: [__vite_ssr_import_6__.RouterLink],
+			selector: "app-navbar",
+			template: "<nav class=\"navbar navbar-expand-lg bg-body-tertiary\">\n  <div class=\"container-fluid\">\n    <a class=\"navbar-brand\" routerLink=\"/\" fragment=\"home\">Nexora Digital</a>\n    <button\n      class=\"navbar-toggler\"\n      type=\"button\"\n      data-bs-toggle=\"collapse\"\n      data-bs-target=\"#navbarNav\"\n      aria-controls=\"navbarNav\"\n      aria-expanded=\"false\"\n      aria-label=\"Toggle navigation\"\n    >\n      <span class=\"navbar-toggler-icon\"></span>\n    </button>\n    <div class=\"collapse navbar-collapse\" id=\"navbarNav\">\n      <ul class=\"navbar-nav me-auto mb-2 mb-lg-0\">\n        <li class=\"nav-item\">\n          <a class=\"nav-link active\" routerLink=\"/\" fragment=\"home\">Home</a>\n        </li>\n        <li class=\"nav-item\">\n          <a class=\"nav-link\" routerLink=\"/\" fragment=\"about\">About Us</a>\n        </li>\n        <li class=\"nav-item\">\n          <a class=\"nav-link\" routerLink=\"/\" fragment=\"contact\">Contact Us</a>\n        </li>\n      </ul>\n    </div>\n  </div>\n</nav>\n"
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_7__.ɵsetClassDebugInfo(Navbar, {
+		className: "Navbar",
+		filePath: "src/app/navbar/navbar.ts",
+		lineNumber: 9
+	});
+})();
+// src/app/home/home.ts
+
+
+var Home = class _Home {
+	static ɵfac = function Home_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _Home)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_9__.ɵɵdefineComponent({
+		type: _Home,
+		selectors: [["app-home"]],
+		decls: 39,
+		vars: 0,
+		consts: [
+			[
+				1,
+				"container",
+				"text-center",
+				"my-5"
+			],
+			[
+				1,
+				"row",
+				"align-items-center",
+				"g-4"
+			],
+			[
+				1,
+				"col",
+				"text-start"
+			],
+			[
+				1,
+				"display-5",
+				"fw-bold",
+				"mb-3"
+			],
+			[
+				1,
+				"lead",
+				"text-muted",
+				"mb-4"
+			],
+			[
+				1,
+				"d-flex",
+				"gap-2"
+			],
+			[
+				"href",
+				"#about",
+				1,
+				"btn",
+				"btn-primary",
+				"btn-lg"
+			],
+			[
+				"href",
+				"#contact",
+				1,
+				"btn",
+				"btn-outline-secondary",
+				"btn-lg"
+			],
+			[1, "col"],
+			[
+				1,
+				"container",
+				"my-5"
+			],
+			[
+				1,
+				"text-center",
+				"fw-bold",
+				"mb-4"
+			],
+			[
+				"id",
+				"accordionFlushExample",
+				1,
+				"accordion",
+				"accordion-flush"
+			],
+			[1, "accordion-item"],
+			[1, "accordion-header"],
+			[
+				"type",
+				"button",
+				"data-bs-toggle",
+				"collapse",
+				"data-bs-target",
+				"#flush-collapseOne",
+				"aria-expanded",
+				"false",
+				"aria-controls",
+				"flush-collapseOne",
+				1,
+				"accordion-button",
+				"collapsed",
+				"fw-semibold"
+			],
+			[
+				"id",
+				"flush-collapseOne",
+				"data-bs-parent",
+				"#accordionFlushExample",
+				1,
+				"accordion-collapse",
+				"collapse"
+			],
+			[1, "accordion-body"],
+			[
+				"type",
+				"button",
+				"data-bs-toggle",
+				"collapse",
+				"data-bs-target",
+				"#flush-collapseTwo",
+				"aria-expanded",
+				"false",
+				"aria-controls",
+				"flush-collapseTwo",
+				1,
+				"accordion-button",
+				"collapsed",
+				"fw-semibold"
+			],
+			[
+				"id",
+				"flush-collapseTwo",
+				"data-bs-parent",
+				"#accordionFlushExample",
+				1,
+				"accordion-collapse",
+				"collapse"
+			],
+			[
+				"type",
+				"button",
+				"data-bs-toggle",
+				"collapse",
+				"data-bs-target",
+				"#flush-collapseThree",
+				"aria-expanded",
+				"false",
+				"aria-controls",
+				"flush-collapseThree",
+				1,
+				"accordion-button",
+				"collapsed",
+				"fw-semibold"
+			],
+			[
+				"id",
+				"flush-collapseThree",
+				"data-bs-parent",
+				"#accordionFlushExample",
+				1,
+				"accordion-collapse",
+				"collapse"
+			]
+		],
+		template: function Home_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_9__.ɵɵelementStart(0, "div", 0)(1, "div", 1)(2, "div", 2)(3, "h1", 3);
+				__vite_ssr_import_9__.ɵɵtext(4, "Welcome to Nexora Digital");
+				__vite_ssr_import_9__.ɵɵelementEnd();
+				__vite_ssr_import_9__.ɵɵelementStart(5, "p", 4);
+				__vite_ssr_import_9__.ɵɵtext(6, " We design, build, and scale custom websites, mobile apps, and cloud automation solutions that help modern businesses grow faster in a digital-first world. ");
+				__vite_ssr_import_9__.ɵɵelementEnd();
+				__vite_ssr_import_9__.ɵɵelementStart(7, "div", 5)(8, "a", 6);
+				__vite_ssr_import_9__.ɵɵtext(9, "About Us");
+				__vite_ssr_import_9__.ɵɵelementEnd();
+				__vite_ssr_import_9__.ɵɵelementStart(10, "a", 7);
+				__vite_ssr_import_9__.ɵɵtext(11, "Contact Us");
+				__vite_ssr_import_9__.ɵɵelementEnd()()();
+				__vite_ssr_import_9__.ɵɵelementStart(12, "div", 8);
+				__vite_ssr_import_9__.ɵɵelement(13, "app-carousel");
+				__vite_ssr_import_9__.ɵɵelementEnd()()();
+				__vite_ssr_import_9__.ɵɵelementStart(14, "section", 9)(15, "h2", 10);
+				__vite_ssr_import_9__.ɵɵtext(16, "Frequently Asked Questions");
+				__vite_ssr_import_9__.ɵɵelementEnd();
+				__vite_ssr_import_9__.ɵɵelementStart(17, "div", 11)(18, "div", 12)(19, "h2", 13)(20, "button", 14);
+				__vite_ssr_import_9__.ɵɵtext(21, " What services does Nexora Digital offer? ");
+				__vite_ssr_import_9__.ɵɵelementEnd()();
+				__vite_ssr_import_9__.ɵɵelementStart(22, "div", 15)(23, "div", 16);
+				__vite_ssr_import_9__.ɵɵtext(24, " We provide end-to-end digital solutions including custom web development, UI/UX design, iOS and Android mobile apps, workflow automation, cloud infrastructure, and SEO optimization tailored to startups and growing enterprises. ");
+				__vite_ssr_import_9__.ɵɵelementEnd()()();
+				__vite_ssr_import_9__.ɵɵelementStart(25, "div", 12)(26, "h2", 13)(27, "button", 17);
+				__vite_ssr_import_9__.ɵɵtext(28, " How long does it take to build a website or mobile app? ");
+				__vite_ssr_import_9__.ɵɵelementEnd()();
+				__vite_ssr_import_9__.ɵɵelementStart(29, "div", 18)(30, "div", 16);
+				__vite_ssr_import_9__.ɵɵtext(31, " A standard responsive business website typically takes 2 to 4 weeks from initial design to launch. Custom web platforms and mobile applications usually range from 6 to 12 weeks depending on features, integrations, and testing requirements. ");
+				__vite_ssr_import_9__.ɵɵelementEnd()()();
+				__vite_ssr_import_9__.ɵɵelementStart(32, "div", 12)(33, "h2", 13)(34, "button", 19);
+				__vite_ssr_import_9__.ɵɵtext(35, " Do you provide ongoing maintenance and technical support after launch? ");
+				__vite_ssr_import_9__.ɵɵelementEnd()();
+				__vite_ssr_import_9__.ɵɵelementStart(36, "div", 20)(37, "div", 16);
+				__vite_ssr_import_9__.ɵɵtext(38, " Yes. Every project includes 30 days of complimentary post-launch support, followed by flexible monthly maintenance plans covering security updates, cloud monitoring, backups, and feature upgrades. ");
+				__vite_ssr_import_9__.ɵɵelementEnd()()()()();
+			}
+		},
+		dependencies: [__vite_ssr_import_0__.Carousel],
+		encapsulation: 2
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_9__.ɵsetClassMetadata(Home, [{
+		type: __vite_ssr_import_8__.Component,
+		args: [{
+			imports: [__vite_ssr_import_0__.Carousel],
+			selector: "app-home",
+			template: "<div class=\"container text-center my-5\">\n  <div class=\"row align-items-center g-4\">\n    <div class=\"col text-start\">\n      <h1 class=\"display-5 fw-bold mb-3\">Welcome to Nexora Digital</h1>\n      <p class=\"lead text-muted mb-4\">\n        We design, build, and scale custom websites, mobile apps, and cloud automation solutions\n        that help modern businesses grow faster in a digital-first world.\n      </p>\n      <div class=\"d-flex gap-2\">\n        <a href=\"#about\" class=\"btn btn-primary btn-lg\">About Us</a>\n        <a href=\"#contact\" class=\"btn btn-outline-secondary btn-lg\">Contact Us</a>\n      </div>\n    </div>\n\n    <div class=\"col\">\n      <app-carousel></app-carousel>\n    </div>\n  </div>\n</div>\n\n<section class=\"container my-5\">\n  <h2 class=\"text-center fw-bold mb-4\">Frequently Asked Questions</h2>\n  <div class=\"accordion accordion-flush\" id=\"accordionFlushExample\">\n    <div class=\"accordion-item\">\n      <h2 class=\"accordion-header\">\n        <button\n          class=\"accordion-button collapsed fw-semibold\"\n          type=\"button\"\n          data-bs-toggle=\"collapse\"\n          data-bs-target=\"#flush-collapseOne\"\n          aria-expanded=\"false\"\n          aria-controls=\"flush-collapseOne\"\n        >\n          What services does Nexora Digital offer?\n        </button>\n      </h2>\n      <div\n        id=\"flush-collapseOne\"\n        class=\"accordion-collapse collapse\"\n        data-bs-parent=\"#accordionFlushExample\"\n      >\n        <div class=\"accordion-body\">\n          We provide end-to-end digital solutions including custom web development, UI/UX design,\n          iOS and Android mobile apps, workflow automation, cloud infrastructure, and SEO\n          optimization tailored to startups and growing enterprises.\n        </div>\n      </div>\n    </div>\n\n    <div class=\"accordion-item\">\n      <h2 class=\"accordion-header\">\n        <button\n          class=\"accordion-button collapsed fw-semibold\"\n          type=\"button\"\n          data-bs-toggle=\"collapse\"\n          data-bs-target=\"#flush-collapseTwo\"\n          aria-expanded=\"false\"\n          aria-controls=\"flush-collapseTwo\"\n        >\n          How long does it take to build a website or mobile app?\n        </button>\n      </h2>\n      <div\n        id=\"flush-collapseTwo\"\n        class=\"accordion-collapse collapse\"\n        data-bs-parent=\"#accordionFlushExample\"\n      >\n        <div class=\"accordion-body\">\n          A standard responsive business website typically takes 2 to 4 weeks from initial design\n          to launch. Custom web platforms and mobile applications usually range from 6 to 12 weeks\n          depending on features, integrations, and testing requirements.\n        </div>\n      </div>\n    </div>\n\n    <div class=\"accordion-item\">\n      <h2 class=\"accordion-header\">\n        <button\n          class=\"accordion-button collapsed fw-semibold\"\n          type=\"button\"\n          data-bs-toggle=\"collapse\"\n          data-bs-target=\"#flush-collapseThree\"\n          aria-expanded=\"false\"\n          aria-controls=\"flush-collapseThree\"\n        >\n          Do you provide ongoing maintenance and technical support after launch?\n        </button>\n      </h2>\n      <div\n        id=\"flush-collapseThree\"\n        class=\"accordion-collapse collapse\"\n        data-bs-parent=\"#accordionFlushExample\"\n      >\n        <div class=\"accordion-body\">\n          Yes. Every project includes 30 days of complimentary post-launch support, followed by\n          flexible monthly maintenance plans covering security updates, cloud monitoring, backups,\n          and feature upgrades.\n        </div>\n      </div>\n    </div>\n  </div>\n</section>\n"
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_9__.ɵsetClassDebugInfo(Home, {
+		className: "Home",
+		filePath: "src/app/home/home.ts",
+		lineNumber: 9
+	});
+})();
+// src/app/about/about.ts
+
+
+var About = class _About {
+	static ɵfac = function About_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _About)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_11__.ɵɵdefineComponent({
+		type: _About,
+		selectors: [["app-about"]],
+		decls: 17,
+		vars: 0,
+		consts: [
+			[
+				1,
+				"container",
+				"my-5"
+			],
+			[
+				1,
+				"row",
+				"align-items-center"
+			],
+			[1, "col"],
+			[
+				1,
+				"col",
+				"text-center"
+			],
+			[
+				"src",
+				"p5.png",
+				"alt",
+				"Arjun Menon - CEO",
+				"width",
+				"250"
+			]
+		],
+		template: function About_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_11__.ɵɵdomElementStart(0, "div", 0)(1, "div", 1)(2, "div", 2)(3, "h2");
+				__vite_ssr_import_11__.ɵɵtext(4, "A Word from Our CEO");
+				__vite_ssr_import_11__.ɵɵdomElementEnd();
+				__vite_ssr_import_11__.ɵɵdomElementStart(5, "p");
+				__vite_ssr_import_11__.ɵɵtext(6, " \"At Nexora Digital, we believe technology should simplify complexity, not add to it. When we started this journey, our goal was simple: to build reliable, user-centered digital products that empower businesses to scale with confidence.\" ");
+				__vite_ssr_import_11__.ɵɵdomElementEnd();
+				__vite_ssr_import_11__.ɵɵdomElementStart(7, "p");
+				__vite_ssr_import_11__.ɵɵtext(8, " Thank you for trusting us as your technology partner as we continue innovating for a digital-first future. ");
+				__vite_ssr_import_11__.ɵɵdomElementEnd()();
+				__vite_ssr_import_11__.ɵɵdomElementStart(9, "div", 3);
+				__vite_ssr_import_11__.ɵɵdomElement(10, "img", 4);
+				__vite_ssr_import_11__.ɵɵdomElementStart(11, "h5");
+				__vite_ssr_import_11__.ɵɵtext(12, "Arjun Menon");
+				__vite_ssr_import_11__.ɵɵdomElementEnd();
+				__vite_ssr_import_11__.ɵɵdomElementStart(13, "p");
+				__vite_ssr_import_11__.ɵɵtext(14, "Founder & Chief Executive Officer");
+				__vite_ssr_import_11__.ɵɵdomElementEnd();
+				__vite_ssr_import_11__.ɵɵdomElementStart(15, "p");
+				__vite_ssr_import_11__.ɵɵtext(16, "M.Tech in Computer Science • 10+ Years in Software Architecture");
+				__vite_ssr_import_11__.ɵɵdomElementEnd()()()();
+			}
+		},
+		encapsulation: 2
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_11__.ɵsetClassMetadata(About, [{
+		type: __vite_ssr_import_10__.Component,
+		args: [{
+			imports: [],
+			selector: "app-about",
+			template: "<div class=\"container my-5\">\n  <div class=\"row align-items-center\">\n    <div class=\"col\">\n      <h2>A Word from Our CEO</h2>\n      <p>\n        \"At Nexora Digital, we believe technology should simplify complexity, not add to it. When\n        we started this journey, our goal was simple: to build reliable, user-centered digital\n        products that empower businesses to scale with confidence.\"\n      </p>\n      <p>\n        Thank you for trusting us as your technology partner as we continue innovating for a\n        digital-first future.\n      </p>\n    </div>\n\n    <div class=\"col text-center\">\n      <img src=\"p5.png\" alt=\"Arjun Menon - CEO\" width=\"250\" />\n      <h5>Arjun Menon</h5>\n      <p>Founder & Chief Executive Officer</p>\n      <p>M.Tech in Computer Science • 10+ Years in Software Architecture</p>\n    </div>\n  </div>\n</div>\n"
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_11__.ɵsetClassDebugInfo(About, {
+		className: "About",
+		filePath: "src/app/about/about.ts",
+		lineNumber: 8
+	});
+})();
+// src/app/contact/contact.ts
+
+
+var Contact = class _Contact {
+	static ɵfac = function Contact_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _Contact)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_13__.ɵɵdefineComponent({
+		type: _Contact,
+		selectors: [["app-contact"]],
+		decls: 40,
+		vars: 0,
+		consts: [
+			[
+				1,
+				"container",
+				"my-5"
+			],
+			[1, "row"],
+			[1, "col"],
+			[1, "mb-3"],
+			[1, "form-label"],
+			[
+				"type",
+				"text",
+				"required",
+				"",
+				1,
+				"form-control"
+			],
+			[
+				"type",
+				"email",
+				"required",
+				"",
+				1,
+				"form-control"
+			],
+			[
+				"required",
+				"",
+				1,
+				"form-select"
+			],
+			[
+				"selected",
+				"",
+				"disabled",
+				""
+			],
+			[
+				"type",
+				"submit",
+				1,
+				"btn",
+				"btn-primary"
+			],
+			[
+				"src",
+				__vite_ssr_import_13__.ɵɵtrustConstantResourceUrl`https://www.google.com/maps?q=Kottayam,+Kerala&output=embed`,
+				"width",
+				"100%",
+				"height",
+				"320"
+			]
+		],
+		template: function Contact_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_13__.ɵɵdomElementStart(0, "div", 0)(1, "h2");
+				__vite_ssr_import_13__.ɵɵtext(2, "Contact Us");
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElementStart(3, "div", 1)(4, "div", 2)(5, "form")(6, "div", 3)(7, "label", 4);
+				__vite_ssr_import_13__.ɵɵtext(8, "Name");
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElement(9, "input", 5);
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElementStart(10, "div", 3)(11, "label", 4);
+				__vite_ssr_import_13__.ɵɵtext(12, "Email");
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElement(13, "input", 6);
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElementStart(14, "div", 3)(15, "label", 4);
+				__vite_ssr_import_13__.ɵɵtext(16, "Service");
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElementStart(17, "select", 7)(18, "option", 8);
+				__vite_ssr_import_13__.ɵɵtext(19, "Select a service");
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElementStart(20, "option");
+				__vite_ssr_import_13__.ɵɵtext(21, "Web Development");
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElementStart(22, "option");
+				__vite_ssr_import_13__.ɵɵtext(23, "Mobile App Development");
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElementStart(24, "option");
+				__vite_ssr_import_13__.ɵɵtext(25, "UI/UX Design");
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElementStart(26, "option");
+				__vite_ssr_import_13__.ɵɵtext(27, "Workflow Automation");
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElementStart(28, "option");
+				__vite_ssr_import_13__.ɵɵtext(29, "Cloud & DevOps");
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElementStart(30, "option");
+				__vite_ssr_import_13__.ɵɵtext(31, "Digital Marketing & SEO");
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElementStart(32, "option");
+				__vite_ssr_import_13__.ɵɵtext(33, "E-Commerce Solutions");
+				__vite_ssr_import_13__.ɵɵdomElementEnd();
+				__vite_ssr_import_13__.ɵɵdomElementStart(34, "option");
+				__vite_ssr_import_13__.ɵɵtext(35, "Custom Software");
+				__vite_ssr_import_13__.ɵɵdomElementEnd()()();
+				__vite_ssr_import_13__.ɵɵdomElementStart(36, "button", 9);
+				__vite_ssr_import_13__.ɵɵtext(37, "Submit");
+				__vite_ssr_import_13__.ɵɵdomElementEnd()()();
+				__vite_ssr_import_13__.ɵɵdomElementStart(38, "div", 2);
+				__vite_ssr_import_13__.ɵɵdomElement(39, "iframe", 10);
+				__vite_ssr_import_13__.ɵɵdomElementEnd()()();
+			}
+		},
+		encapsulation: 2
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_13__.ɵsetClassMetadata(Contact, [{
+		type: __vite_ssr_import_12__.Component,
+		args: [{
+			imports: [],
+			selector: "app-contact",
+			template: "<div class=\"container my-5\">\n  <h2>Contact Us</h2>\n  <div class=\"row\">\n    <div class=\"col\">\n      <form>\n        <div class=\"mb-3\">\n          <label class=\"form-label\">Name</label>\n          <input type=\"text\" class=\"form-control\" required />\n        </div>\n\n        <div class=\"mb-3\">\n          <label class=\"form-label\">Email</label>\n          <input type=\"email\" class=\"form-control\" required />\n        </div>\n\n        <div class=\"mb-3\">\n          <label class=\"form-label\">Service</label>\n          <select class=\"form-select\" required>\n            <option selected disabled>Select a service</option>\n            <option>Web Development</option>\n            <option>Mobile App Development</option>\n            <option>UI/UX Design</option>\n            <option>Workflow Automation</option>\n            <option>Cloud & DevOps</option>\n            <option>Digital Marketing & SEO</option>\n            <option>E-Commerce Solutions</option>\n            <option>Custom Software</option>\n          </select>\n        </div>\n\n        <button type=\"submit\" class=\"btn btn-primary\">Submit</button>\n      </form>\n    </div>\n\n    <div class=\"col\">\n      <iframe\n        src=\"https://www.google.com/maps?q=Kottayam,+Kerala&output=embed\"\n        width=\"100%\"\n        height=\"320\"\n      ></iframe>\n    </div>\n  </div>\n</div>\n"
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_13__.ɵsetClassDebugInfo(Contact, {
+		className: "Contact",
+		filePath: "src/app/contact/contact.ts",
+		lineNumber: 8
+	});
+})();
+// src/app/footer/footer.ts
+
+
+var Footer = class _Footer {
+	static ɵfac = function Footer_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _Footer)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_15__.ɵɵdefineComponent({
+		type: _Footer,
+		selectors: [["app-footer"]],
+		decls: 7,
+		vars: 0,
+		consts: [[
+			1,
+			"bg-dark",
+			"text-white",
+			"text-center",
+			"p-4"
+		]],
+		template: function Footer_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_15__.ɵɵdomElementStart(0, "footer", 0)(1, "h4");
+				__vite_ssr_import_15__.ɵɵtext(2, "Nexora Digital");
+				__vite_ssr_import_15__.ɵɵdomElementEnd();
+				__vite_ssr_import_15__.ɵɵdomElementStart(3, "p");
+				__vite_ssr_import_15__.ɵɵtext(4, "Providing Smart Technology Solutions");
+				__vite_ssr_import_15__.ɵɵdomElementEnd();
+				__vite_ssr_import_15__.ɵɵdomElementStart(5, "p");
+				__vite_ssr_import_15__.ɵɵtext(6, "© 2026 Nexora Digital. All Rights Reserved.");
+				__vite_ssr_import_15__.ɵɵdomElementEnd()();
+			}
+		},
+		encapsulation: 2
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_15__.ɵsetClassMetadata(Footer, [{
+		type: __vite_ssr_import_14__.Component,
+		args: [{
+			imports: [],
+			selector: "app-footer",
+			template: "<footer class=\"bg-dark text-white text-center p-4\">\n  <h4>Nexora Digital</h4>\n  <p>Providing Smart Technology Solutions</p>\n  <p>© 2026 Nexora Digital. All Rights Reserved.</p>\n</footer>\n"
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_15__.ɵsetClassDebugInfo(Footer, {
+		className: "Footer",
+		filePath: "src/app/footer/footer.ts",
+		lineNumber: 8
+	});
+})();
+// src/app/app.ts
+
+var App = class _App {
+	title = (0,__vite_ssr_import_4__.signal)("proj", ...ngDevMode ? [{ debugName: "title" }] : 
+	/* istanbul ignore next */
+	[]);
+	static ɵfac = function App_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _App)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_16__.ɵɵdefineComponent({
+		type: _App,
+		selectors: [["app-root"]],
+		decls: 8,
+		vars: 0,
+		consts: [
+			["id", "home"],
+			["id", "about"],
+			["id", "contact"]
+		],
+		template: function App_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_16__.ɵɵelement(0, "app-navbar");
+				__vite_ssr_import_16__.ɵɵelementStart(1, "div", 0);
+				__vite_ssr_import_16__.ɵɵelement(2, "app-home");
+				__vite_ssr_import_16__.ɵɵelementEnd();
+				__vite_ssr_import_16__.ɵɵelementStart(3, "div", 1);
+				__vite_ssr_import_16__.ɵɵelement(4, "app-about");
+				__vite_ssr_import_16__.ɵɵelementEnd();
+				__vite_ssr_import_16__.ɵɵelementStart(5, "div", 2);
+				__vite_ssr_import_16__.ɵɵelement(6, "app-contact");
+				__vite_ssr_import_16__.ɵɵelementEnd();
+				__vite_ssr_import_16__.ɵɵelement(7, "app-footer");
+			}
+		},
+		dependencies: [
+			Navbar,
+			Home,
+			About,
+			Contact,
+			Footer
+		],
+		encapsulation: 2
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_16__.ɵsetClassMetadata(App, [{
+		type: __vite_ssr_import_4__.Component,
+		args: [{
+			imports: [
+				Navbar,
+				Home,
+				About,
+				Contact,
+				Footer
+			],
+			selector: "app-root",
+			template: "<app-navbar></app-navbar>\n\n<div id=\"home\">\n  <app-home></app-home>\n</div>\n\n<div id=\"about\">\n  <app-about></app-about>\n</div>\n\n<div id=\"contact\">\n  <app-contact></app-contact>\n</div>\n\n<app-footer></app-footer>\n",
+			styles: ["/* src/app/app.css */\n"]
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_16__.ɵsetClassDebugInfo(App, {
+		className: "App",
+		filePath: "src/app/app.ts",
+		lineNumber: 14
+	});
+})();
+// src/app/app.routes.ts
+var routes = [];
+// src/app/app.spec.ts
+describe("App", () => {
+	beforeEach(async () => {
+		await __vite_ssr_import_2__.TestBed.configureTestingModule({
+			imports: [App],
+			providers: [(0,__vite_ssr_import_3__.provideRouter)(routes)]
+		}).compileComponents();
+	});
+	it("should create the app", () => {
+		const fixture = __vite_ssr_import_2__.TestBed.createComponent(App);
+		const app = fixture.componentInstance;
+		expect(app).toBeTruthy();
+	});
+	it("should render brand name", async () => {
+		const fixture = __vite_ssr_import_2__.TestBed.createComponent(App);
+		await fixture.whenStable();
+		const compiled = fixture.nativeElement;
+		expect(compiled.querySelector(".navbar-brand")?.textContent).toContain("Nexora Digital");
+	});
+});
+//# debugId=76213d4a-d9f4-5c28-bda7-6cd0194a4aa5
+//# sourceMappingURL=spec-app-app.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXkzL3Byb2ovc3JjL2FwcC9hcHAuc3BlYy50cyIseyJ1cmxzIjoiNSIsImlkcyI6IjYifSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiXSxbXSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiXSx7fSwiL2NodW5rLTNXUk4yRkNFLmpzIiwiL2NodW5rLUNHWkJWNkJELmpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb3JlL2Zlc20yMDIyL3Rlc3RpbmcubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9yb3V0ZXIvZmVzbTIwMjIvcm91dGVyLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi9jb3JlLm1qcyJd
+//# vitestSourceMap={"version":3,"mappings":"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","names":["\\u0275\\u0275elementStart","\\u0275\\u0275text","\\u0275\\u0275elementEnd","\\u0275\\u0275element","Component","\\u0275\\u0275domElementStart","\\u0275\\u0275domElementEnd","\\u0275\\u0275domElement","\\u0275\\u0275trustConstantResourceUrl"],"ignoreList":[],"sources":["app.spec.ts","app.ts","navbar/navbar.ts","home/home.ts","about/about.ts","contact/contact.ts","footer/footer.ts","navbar/navbar.html","home/home.html","about/about.html","contact/contact.html","footer/footer.html","app.html","app.routes.ts"],"sourcesContent":["import { TestBed } from '@angular/core/testing';\nimport { provideRouter } from '@angular/router';\nimport { App } from './app';\nimport { routes } from './app.routes';\n\ndescribe('App', () => {\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [App],\n      providers: [provideRouter(routes)],\n    }).compileComponents();\n  });\n\n  it('should create the app', () => {\n    const fixture = TestBed.createComponent(App);\n    const app = fixture.componentInstance;\n    expect(app).toBeTruthy();\n  });\n\n  it('should render brand name', async () => {\n    const fixture = TestBed.createComponent(App);\n    await fixture.whenStable();\n    const compiled = fixture.nativeElement as HTMLElement;\n    expect(compiled.querySelector('.navbar-brand')?.textContent).toContain('Nexora Digital');\n  });\n});\n","import { Component, signal } from '@angular/core';\nimport { Navbar } from './navbar/navbar';\nimport { Home } from './home/home';\nimport { About } from './about/about';\nimport { Contact } from './contact/contact';\nimport { Footer } from './footer/footer';\n\n@Component({\n  imports: [Navbar, Home, About, Contact, Footer],\n  selector: 'app-root',\n  styleUrl: './app.css',\n  templateUrl: './app.html',\n})\nexport class App {\n  protected readonly title = signal('proj');\n}\n","import { Component } from '@angular/core';\nimport { RouterLink } from '@angular/router';\n\n@Component({\n  imports: [RouterLink],\n  selector: 'app-navbar',\n  templateUrl: './navbar.html',\n})\nexport class Navbar {}\n","import { Component } from '@angular/core';\nimport { Carousel } from '../carousel/carousel';\n\n@Component({\n  imports: [Carousel],\n  selector: 'app-home',\n  templateUrl: './home.html',\n})\nexport class Home {}\n","import { Component } from '@angular/core';\n\n@Component({\n  imports: [],\n  selector: 'app-about',\n  templateUrl: './about.html',\n})\nexport class About {}\n","import { Component } from '@angular/core';\n\n@Component({\n  imports: [],\n  selector: 'app-contact',\n  templateUrl: './contact.html',\n})\nexport class Contact {}\n","import { Component } from '@angular/core';\n\n@Component({\n  imports: [],\n  selector: 'app-footer',\n  templateUrl: './footer.html',\n})\nexport class Footer {}\n","<nav class=\"navbar navbar-expand-lg bg-body-tertiary\">\n  <div class=\"container-fluid\">\n    <a class=\"navbar-brand\" routerLink=\"/\" fragment=\"home\">Nexora Digital</a>\n    <button\n      class=\"navbar-toggler\"\n      type=\"button\"\n      data-bs-toggle=\"collapse\"\n      data-bs-target=\"#navbarNav\"\n      aria-controls=\"navbarNav\"\n      aria-expanded=\"false\"\n      aria-label=\"Toggle navigation\"\n    >\n      <span class=\"navbar-toggler-icon\"></span>\n    </button>\n    <div class=\"collapse navbar-collapse\" id=\"navbarNav\">\n      <ul class=\"navbar-nav me-auto mb-2 mb-lg-0\">\n        <li class=\"nav-item\">\n          <a class=\"nav-link active\" routerLink=\"/\" fragment=\"home\">Home</a>\n        </li>\n        <li class=\"nav-item\">\n          <a class=\"nav-link\" routerLink=\"/\" fragment=\"about\">About Us</a>\n        </li>\n        <li class=\"nav-item\">\n          <a class=\"nav-link\" routerLink=\"/\" fragment=\"contact\">Contact Us</a>\n        </li>\n      </ul>\n    </div>\n  </div>\n</nav>\n","<div class=\"container text-center my-5\">\n  <div class=\"row align-items-center g-4\">\n    <div class=\"col text-start\">\n      <h1 class=\"display-5 fw-bold mb-3\">Welcome to Nexora Digital</h1>\n      <p class=\"lead text-muted mb-4\">\n        We design, build, and scale custom websites, mobile apps, and cloud automation solutions\n        that help modern businesses grow faster in a digital-first world.\n      </p>\n      <div class=\"d-flex gap-2\">\n        <a href=\"#about\" class=\"btn btn-primary btn-lg\">About Us</a>\n        <a href=\"#contact\" class=\"btn btn-outline-secondary btn-lg\">Contact Us</a>\n      </div>\n    </div>\n\n    <div class=\"col\">\n      <app-carousel></app-carousel>\n    </div>\n  </div>\n</div>\n\n<section class=\"container my-5\">\n  <h2 class=\"text-center fw-bold mb-4\">Frequently Asked Questions</h2>\n  <div class=\"accordion accordion-flush\" id=\"accordionFlushExample\">\n    <div class=\"accordion-item\">\n      <h2 class=\"accordion-header\">\n        <button\n          class=\"accordion-button collapsed fw-semibold\"\n          type=\"button\"\n          data-bs-toggle=\"collapse\"\n          data-bs-target=\"#flush-collapseOne\"\n          aria-expanded=\"false\"\n          aria-controls=\"flush-collapseOne\"\n        >\n          What services does Nexora Digital offer?\n        </button>\n      </h2>\n      <div\n        id=\"flush-collapseOne\"\n        class=\"accordion-collapse collapse\"\n        data-bs-parent=\"#accordionFlushExample\"\n      >\n        <div class=\"accordion-body\">\n          We provide end-to-end digital solutions including custom web development, UI/UX design,\n          iOS and Android mobile apps, workflow automation, cloud infrastructure, and SEO\n          optimization tailored to startups and growing enterprises.\n        </div>\n      </div>\n    </div>\n\n    <div class=\"accordion-item\">\n      <h2 class=\"accordion-header\">\n        <button\n          class=\"accordion-button collapsed fw-semibold\"\n          type=\"button\"\n          data-bs-toggle=\"collapse\"\n          data-bs-target=\"#flush-collapseTwo\"\n          aria-expanded=\"false\"\n          aria-controls=\"flush-collapseTwo\"\n        >\n          How long does it take to build a website or mobile app?\n        </button>\n      </h2>\n      <div\n        id=\"flush-collapseTwo\"\n        class=\"accordion-collapse collapse\"\n        data-bs-parent=\"#accordionFlushExample\"\n      >\n        <div class=\"accordion-body\">\n          A standard responsive business website typically takes 2 to 4 weeks from initial design\n          to launch. Custom web platforms and mobile applications usually range from 6 to 12 weeks\n          depending on features, integrations, and testing requirements.\n        </div>\n      </div>\n    </div>\n\n    <div class=\"accordion-item\">\n      <h2 class=\"accordion-header\">\n        <button\n          class=\"accordion-button collapsed fw-semibold\"\n          type=\"button\"\n          data-bs-toggle=\"collapse\"\n          data-bs-target=\"#flush-collapseThree\"\n          aria-expanded=\"false\"\n          aria-controls=\"flush-collapseThree\"\n        >\n          Do you provide ongoing maintenance and technical support after launch?\n        </button>\n      </h2>\n      <div\n        id=\"flush-collapseThree\"\n        class=\"accordion-collapse collapse\"\n        data-bs-parent=\"#accordionFlushExample\"\n      >\n        <div class=\"accordion-body\">\n          Yes. Every project includes 30 days of complimentary post-launch support, followed by\n          flexible monthly maintenance plans covering security updates, cloud monitoring, backups,\n          and feature upgrades.\n        </div>\n      </div>\n    </div>\n  </div>\n</section>\n","<div class=\"container my-5\">\n  <div class=\"row align-items-center\">\n    <div class=\"col\">\n      <h2>A Word from Our CEO</h2>\n      <p>\n        \"At Nexora Digital, we believe technology should simplify complexity, not add to it. When\n        we started this journey, our goal was simple: to build reliable, user-centered digital\n        products that empower businesses to scale with confidence.\"\n      </p>\n      <p>\n        Thank you for trusting us as your technology partner as we continue innovating for a\n        digital-first future.\n      </p>\n    </div>\n\n    <div class=\"col text-center\">\n      <img src=\"p5.png\" alt=\"Arjun Menon - CEO\" width=\"250\" />\n      <h5>Arjun Menon</h5>\n      <p>Founder & Chief Executive Officer</p>\n      <p>M.Tech in Computer Science • 10+ Years in Software Architecture</p>\n    </div>\n  </div>\n</div>\n","<div class=\"container my-5\">\n  <h2>Contact Us</h2>\n  <div class=\"row\">\n    <div class=\"col\">\n      <form>\n        <div class=\"mb-3\">\n          <label class=\"form-label\">Name</label>\n          <input type=\"text\" class=\"form-control\" required />\n        </div>\n\n        <div class=\"mb-3\">\n          <label class=\"form-label\">Email</label>\n          <input type=\"email\" class=\"form-control\" required />\n        </div>\n\n        <div class=\"mb-3\">\n          <label class=\"form-label\">Service</label>\n          <select class=\"form-select\" required>\n            <option selected disabled>Select a service</option>\n            <option>Web Development</option>\n            <option>Mobile App Development</option>\n            <option>UI/UX Design</option>\n            <option>Workflow Automation</option>\n            <option>Cloud & DevOps</option>\n            <option>Digital Marketing & SEO</option>\n            <option>E-Commerce Solutions</option>\n            <option>Custom Software</option>\n          </select>\n        </div>\n\n        <button type=\"submit\" class=\"btn btn-primary\">Submit</button>\n      </form>\n    </div>\n\n    <div class=\"col\">\n      <iframe\n        src=\"https://www.google.com/maps?q=Kottayam,+Kerala&output=embed\"\n        width=\"100%\"\n        height=\"320\"\n      ></iframe>\n    </div>\n  </div>\n</div>\n","<footer class=\"bg-dark text-white text-center p-4\">\n  <h4>Nexora Digital</h4>\n  <p>Providing Smart Technology Solutions</p>\n  <p>© 2026 Nexora Digital. All Rights Reserved.</p>\n</footer>\n","<app-navbar></app-navbar>\n\n<div id=\"home\">\n  <app-home></app-home>\n</div>\n\n<div id=\"about\">\n  <app-about></app-about>\n</div>\n\n<div id=\"contact\">\n  <app-contact></app-contact>\n</div>\n\n<app-footer></app-footer>\n","import { Routes } from '@angular/router';\n\nexport const routes: Routes = [];\n"],"file":"/src/app/app.spec.ts"}

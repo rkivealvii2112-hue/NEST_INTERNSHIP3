@@ -1,0 +1,26 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-ZH4PKA4A.js", {"importedNames":["Api"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http.mjs", {"importedNames":["provideHttpClient"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/common/fesm2022/http-testing.mjs", {"importedNames":["provideHttpClientTesting"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+
+
+// src/app/api.spec.ts
+
+
+
+describe("Api", () => {
+	let service;
+	beforeEach(() => {
+		__vite_ssr_import_4__.TestBed.configureTestingModule({ providers: [(0,__vite_ssr_import_2__.provideHttpClient)(), (0,__vite_ssr_import_3__.provideHttpClientTesting)()] });
+		service = __vite_ssr_import_4__.TestBed.inject((0,__vite_ssr_import_0__.Api));
+	});
+	it("should be created", () => {
+		expect(service).toBeTruthy();
+	});
+});
+//# debugId=982f38dd-708d-5a0d-abdf-292b6d143cd6
+//# sourceMappingURL=spec-app-api.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXkzL3Byb2ovc3JjL2FwcC9hcGkuc3BlYy50cyIseyJ1cmxzIjoiNSIsImlkcyI6IjYifSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiXSxbXSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiXSx7fSwiL2NodW5rLVpINFBLQTRBLmpzIiwiL2NodW5rLUNHWkJWNkJELmpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb21tb24vZmVzbTIwMjIvaHR0cC5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvbW1vbi9mZXNtMjAyMi9odHRwLXRlc3RpbmcubWpzIiwiL25vZGVfbW9kdWxlcy9AYW5ndWxhci9jb3JlL2Zlc20yMDIyL3Rlc3RpbmcubWpzIl0=
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;;AAAA;AACA;AACA;;;;;;;AAGA,SAAS,aAAa;CACpB,IAAI;CAEJ,iBAAiB;EACf,8BAAQ,uBAAuB,EAC7B,WAAW,CAAC,6CAAkB,EAAG,oDAA0B,EAC7D,CAAC;EACD,UAAU,8BAAQ,UAAO,0BAAG;CAC9B,CAAC;CAED,GAAG,2BAA2B;EAC5B,OAAO,OAAO,EAAE,WAAW;CAC7B,CAAC;AACH,CAAC","names":[],"ignoreList":[],"sources":["api.spec.ts"],"sourcesContent":["import { provideHttpClient } from '@angular/common/http';\nimport { provideHttpClientTesting } from '@angular/common/http/testing';\nimport { TestBed } from '@angular/core/testing';\nimport { Api } from './api';\n\ndescribe('Api', () => {\n  let service: Api;\n\n  beforeEach(() => {\n    TestBed.configureTestingModule({\n      providers: [provideHttpClient(), provideHttpClientTesting()],\n    });\n    service = TestBed.inject(Api);\n  });\n\n  it('should be created', () => {\n    expect(service).toBeTruthy();\n  });\n});\n"],"file":"/src/app/api.spec.ts"}

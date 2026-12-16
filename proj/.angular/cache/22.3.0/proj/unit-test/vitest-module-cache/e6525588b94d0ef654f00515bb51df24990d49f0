@@ -1,0 +1,290 @@
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/chunk-CGZBV6BD.js");
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/testing.mjs", {"importedNames":["TestBed"]});
+const __vite_ssr_import_2__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["provideRouter"]});
+const __vite_ssr_import_3__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component","signal"]});
+const __vite_ssr_import_4__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterOutlet"]});
+const __vite_ssr_import_5__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_6__ = await __vite_ssr_import__("/node_modules/@angular/router/fesm2022/router.mjs", {"importedNames":["RouterLink","RouterLinkActive"]});
+const __vite_ssr_import_7__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+const __vite_ssr_import_8__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["Component"]});
+const __vite_ssr_import_9__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+const __vite_ssr_import_10__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+
+// src/app/app.spec.ts
+
+
+// src/app/app.ts
+
+
+// src/app/navbar/navbar.ts
+
+
+
+var _c0 = () => ({ exact: true });
+var Navbar = class _Navbar {
+	static ɵfac = function Navbar_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _Navbar)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_7__.ɵɵdefineComponent({
+		type: _Navbar,
+		selectors: [["app-navbar"]],
+		decls: 17,
+		vars: 2,
+		consts: [
+			[
+				1,
+				"navbar",
+				"navbar-expand-lg",
+				"bg-body-tertiary"
+			],
+			[1, "container-fluid"],
+			[
+				"routerLink",
+				"/",
+				1,
+				"navbar-brand"
+			],
+			[
+				"type",
+				"button",
+				"data-bs-toggle",
+				"collapse",
+				"data-bs-target",
+				"#navbarNav",
+				"aria-controls",
+				"navbarNav",
+				"aria-expanded",
+				"false",
+				"aria-label",
+				"Toggle navigation",
+				1,
+				"navbar-toggler"
+			],
+			[1, "navbar-toggler-icon"],
+			[
+				"id",
+				"navbarNav",
+				1,
+				"collapse",
+				"navbar-collapse"
+			],
+			[
+				1,
+				"navbar-nav",
+				"me-auto",
+				"mb-2",
+				"mb-lg-0"
+			],
+			[1, "nav-item"],
+			[
+				"routerLink",
+				"/",
+				"routerLinkActive",
+				"active",
+				1,
+				"nav-link",
+				3,
+				"routerLinkActiveOptions"
+			],
+			[
+				"routerLink",
+				"/about",
+				"routerLinkActive",
+				"active",
+				1,
+				"nav-link"
+			],
+			[
+				"routerLink",
+				"/contact",
+				"routerLinkActive",
+				"active",
+				1,
+				"nav-link"
+			]
+		],
+		template: function Navbar_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_7__.ɵɵelementStart(0, "nav", 0)(1, "div", 1)(2, "a", 2);
+				__vite_ssr_import_7__.ɵɵtext(3, "Nexora Digital");
+				__vite_ssr_import_7__.ɵɵelementEnd();
+				__vite_ssr_import_7__.ɵɵelementStart(4, "button", 3);
+				__vite_ssr_import_7__.ɵɵelement(5, "span", 4);
+				__vite_ssr_import_7__.ɵɵelementEnd();
+				__vite_ssr_import_7__.ɵɵelementStart(6, "div", 5)(7, "ul", 6)(8, "li", 7)(9, "a", 8);
+				__vite_ssr_import_7__.ɵɵtext(10, " Home ");
+				__vite_ssr_import_7__.ɵɵelementEnd()();
+				__vite_ssr_import_7__.ɵɵelementStart(11, "li", 7)(12, "a", 9);
+				__vite_ssr_import_7__.ɵɵtext(13, "About Us");
+				__vite_ssr_import_7__.ɵɵelementEnd()();
+				__vite_ssr_import_7__.ɵɵelementStart(14, "li", 7)(15, "a", 10);
+				__vite_ssr_import_7__.ɵɵtext(16, "Contact Us");
+				__vite_ssr_import_7__.ɵɵelementEnd()()()()()();
+			};
+			if (rf & 2) {
+				__vite_ssr_import_7__.ɵɵadvance(9);
+				__vite_ssr_import_7__.ɵɵproperty("routerLinkActiveOptions", __vite_ssr_import_7__.ɵɵpureFunction0(1, _c0));
+			}
+		},
+		dependencies: [__vite_ssr_import_6__.RouterLink, __vite_ssr_import_6__.RouterLinkActive],
+		encapsulation: 2
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_7__.ɵsetClassMetadata(Navbar, [{
+		type: __vite_ssr_import_5__.Component,
+		args: [{
+			imports: [__vite_ssr_import_6__.RouterLink, __vite_ssr_import_6__.RouterLinkActive],
+			selector: "app-navbar",
+			template: "<nav class=\"navbar navbar-expand-lg bg-body-tertiary\">\n  <div class=\"container-fluid\">\n    <a class=\"navbar-brand\" routerLink=\"/\">Nexora Digital</a>\n    <button\n      class=\"navbar-toggler\"\n      type=\"button\"\n      data-bs-toggle=\"collapse\"\n      data-bs-target=\"#navbarNav\"\n      aria-controls=\"navbarNav\"\n      aria-expanded=\"false\"\n      aria-label=\"Toggle navigation\"\n    >\n      <span class=\"navbar-toggler-icon\"></span>\n    </button>\n    <div class=\"collapse navbar-collapse\" id=\"navbarNav\">\n      <ul class=\"navbar-nav me-auto mb-2 mb-lg-0\">\n        <li class=\"nav-item\">\n          <a\n            class=\"nav-link\"\n            routerLink=\"/\"\n            routerLinkActive=\"active\"\n            [routerLinkActiveOptions]=\"{ exact: true }\"\n          >\n            Home\n          </a>\n        </li>\n        <li class=\"nav-item\">\n          <a class=\"nav-link\" routerLink=\"/about\" routerLinkActive=\"active\">About Us</a>\n        </li>\n        <li class=\"nav-item\">\n          <a class=\"nav-link\" routerLink=\"/contact\" routerLinkActive=\"active\">Contact Us</a>\n        </li>\n      </ul>\n    </div>\n  </div>\n</nav>\n"
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_7__.ɵsetClassDebugInfo(Navbar, {
+		className: "Navbar",
+		filePath: "src/app/navbar/navbar.ts",
+		lineNumber: 9
+	});
+})();
+// src/app/footer/footer.ts
+
+
+var Footer = class _Footer {
+	static ɵfac = function Footer_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _Footer)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_9__.ɵɵdefineComponent({
+		type: _Footer,
+		selectors: [["app-footer"]],
+		decls: 7,
+		vars: 0,
+		consts: [[
+			1,
+			"bg-dark",
+			"text-white",
+			"text-center",
+			"p-4"
+		]],
+		template: function Footer_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_9__.ɵɵdomElementStart(0, "footer", 0)(1, "h4");
+				__vite_ssr_import_9__.ɵɵtext(2, "Nexora Digital");
+				__vite_ssr_import_9__.ɵɵdomElementEnd();
+				__vite_ssr_import_9__.ɵɵdomElementStart(3, "p");
+				__vite_ssr_import_9__.ɵɵtext(4, "Providing Smart Technology Solutions");
+				__vite_ssr_import_9__.ɵɵdomElementEnd();
+				__vite_ssr_import_9__.ɵɵdomElementStart(5, "p");
+				__vite_ssr_import_9__.ɵɵtext(6, "© 2026 Nexora Digital. All Rights Reserved.");
+				__vite_ssr_import_9__.ɵɵdomElementEnd()();
+			}
+		},
+		encapsulation: 2
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_9__.ɵsetClassMetadata(Footer, [{
+		type: __vite_ssr_import_8__.Component,
+		args: [{
+			imports: [],
+			selector: "app-footer",
+			template: "<footer class=\"bg-dark text-white text-center p-4\">\n  <h4>Nexora Digital</h4>\n  <p>Providing Smart Technology Solutions</p>\n  <p>© 2026 Nexora Digital. All Rights Reserved.</p>\n</footer>\n"
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_9__.ɵsetClassDebugInfo(Footer, {
+		className: "Footer",
+		filePath: "src/app/footer/footer.ts",
+		lineNumber: 8
+	});
+})();
+// src/app/app.ts
+
+var App = class _App {
+	title = (0,__vite_ssr_import_3__.signal)("proj", ...ngDevMode ? [{ debugName: "title" }] : 
+	/* istanbul ignore next */
+	[]);
+	static ɵfac = function App_Factory(__ngFactoryType__) {
+		return new (__ngFactoryType__ || _App)();
+	};
+	static ɵcmp = /* @__PURE__ */ __vite_ssr_import_10__.ɵɵdefineComponent({
+		type: _App,
+		selectors: [["app-root"]],
+		decls: 3,
+		vars: 0,
+		template: function App_Template(rf, ctx) {
+			if (rf & 1) {
+				__vite_ssr_import_10__.ɵɵelement(0, "app-navbar")(1, "router-outlet")(2, "app-footer");
+			}
+		},
+		dependencies: [
+			__vite_ssr_import_4__.RouterOutlet,
+			Navbar,
+			Footer
+		],
+		encapsulation: 2
+	});
+};
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_10__.ɵsetClassMetadata(App, [{
+		type: __vite_ssr_import_3__.Component,
+		args: [{
+			imports: [
+				__vite_ssr_import_4__.RouterOutlet,
+				Navbar,
+				Footer
+			],
+			selector: "app-root",
+			template: "<app-navbar></app-navbar>\n\n<router-outlet></router-outlet>\n\n<app-footer></app-footer>\n",
+			styles: ["/* src/app/app.css */\n"]
+		}]
+	}], null, null);
+})();
+(() => {
+	(typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_10__.ɵsetClassDebugInfo(App, {
+		className: "App",
+		filePath: "src/app/app.ts",
+		lineNumber: 12
+	});
+})();
+// src/app/app.routes.ts
+var routes = [
+	{
+		path: "",
+		loadComponent: () => __vite_ssr_dynamic_import__("/chunk-XWRCTBZ2.js").then((m) => m.Home)
+	},
+	{
+		path: "about",
+		loadComponent: () => __vite_ssr_dynamic_import__("/chunk-SRA74O4S.js").then((m) => m.About)
+	},
+	{
+		path: "contact",
+		loadComponent: () => __vite_ssr_dynamic_import__("/chunk-3IZEZZPL.js").then((m) => m.Contact)
+	}
+];
+// src/app/app.spec.ts
+describe("App", () => {
+	beforeEach(async () => {
+		await __vite_ssr_import_1__.TestBed.configureTestingModule({
+			imports: [App],
+			providers: [(0,__vite_ssr_import_2__.provideRouter)(routes)]
+		}).compileComponents();
+	});
+	it("should create the app", () => {
+		const fixture = __vite_ssr_import_1__.TestBed.createComponent(App);
+		const app = fixture.componentInstance;
+		expect(app).toBeTruthy();
+	});
+	it("should render brand name", async () => {
+		const fixture = __vite_ssr_import_1__.TestBed.createComponent(App);
+		await fixture.whenStable();
+		const compiled = fixture.nativeElement;
+		expect(compiled.querySelector(".navbar-brand")?.textContent).toContain("Nexora Digital");
+	});
+});
+//# debugId=14d60533-3c1a-5087-8be2-5582dc628ccd
+//# sourceMappingURL=spec-app-app.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIkM6L1VzZXJzL2FsdmluL0Rlc2t0b3AvbmVzdC9kYXkzL3Byb2ovc3JjL2FwcC9hcHAuc3BlYy50cyIseyJ1cmxzIjoiNSIsImlkcyI6IjYifSxbIjciLCI4IiwiOSIsIjEwIl0sWyIxMSIsIjEyIiwiMTMiXSxbIjciLCI4IiwiOSIsIjEwIiwiMTEiLCIxMiIsIjEzIl0se30sIi9jaHVuay1DR1pCVjZCRC5qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvY29yZS9mZXNtMjAyMi90ZXN0aW5nLm1qcyIsIi9ub2RlX21vZHVsZXMvQGFuZ3VsYXIvcm91dGVyL2Zlc20yMDIyL3JvdXRlci5tanMiLCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvY29yZS5tanMiLCIvY2h1bmstWFdSQ1RCWjIuanMiLCIvY2h1bmstU1JBNzRPNFMuanMiLCIvY2h1bmstM0laRVpaUEwuanMiXQ==
+//# vitestSourceMap={"version":3,"mappings":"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","names":["\\u0275\\u0275elementStart","\\u0275\\u0275text","\\u0275\\u0275elementEnd","\\u0275\\u0275element","\\u0275\\u0275advance","\\u0275\\u0275property","\\u0275\\u0275pureFunction0","\\u0275\\u0275domElementStart","\\u0275\\u0275domElementEnd","Component"],"ignoreList":[],"sources":["app.spec.ts","app.ts","navbar/navbar.ts","footer/footer.ts","navbar/navbar.html","footer/footer.html","app.html","app.routes.ts"],"sourcesContent":["import { TestBed } from '@angular/core/testing';\nimport { provideRouter } from '@angular/router';\nimport { App } from './app';\nimport { routes } from './app.routes';\n\ndescribe('App', () => {\n  beforeEach(async () => {\n    await TestBed.configureTestingModule({\n      imports: [App],\n      providers: [provideRouter(routes)],\n    }).compileComponents();\n  });\n\n  it('should create the app', () => {\n    const fixture = TestBed.createComponent(App);\n    const app = fixture.componentInstance;\n    expect(app).toBeTruthy();\n  });\n\n  it('should render brand name', async () => {\n    const fixture = TestBed.createComponent(App);\n    await fixture.whenStable();\n    const compiled = fixture.nativeElement as HTMLElement;\n    expect(compiled.querySelector('.navbar-brand')?.textContent).toContain('Nexora Digital');\n  });\n});\n","import { Component, signal } from '@angular/core';\nimport { RouterOutlet } from '@angular/router';\nimport { Navbar } from './navbar/navbar';\nimport { Footer } from './footer/footer';\n\n@Component({\n  imports: [RouterOutlet, Navbar, Footer],\n  selector: 'app-root',\n  styleUrl: './app.css',\n  templateUrl: './app.html',\n})\nexport class App {\n  protected readonly title = signal('proj');\n}\n","import { Component } from '@angular/core';\nimport { RouterLink, RouterLinkActive } from '@angular/router';\n\n@Component({\n  imports: [RouterLink, RouterLinkActive],\n  selector: 'app-navbar',\n  templateUrl: './navbar.html',\n})\nexport class Navbar {}\n","import { Component } from '@angular/core';\n\n@Component({\n  imports: [],\n  selector: 'app-footer',\n  templateUrl: './footer.html',\n})\nexport class Footer {}\n","<nav class=\"navbar navbar-expand-lg bg-body-tertiary\">\n  <div class=\"container-fluid\">\n    <a class=\"navbar-brand\" routerLink=\"/\">Nexora Digital</a>\n    <button\n      class=\"navbar-toggler\"\n      type=\"button\"\n      data-bs-toggle=\"collapse\"\n      data-bs-target=\"#navbarNav\"\n      aria-controls=\"navbarNav\"\n      aria-expanded=\"false\"\n      aria-label=\"Toggle navigation\"\n    >\n      <span class=\"navbar-toggler-icon\"></span>\n    </button>\n    <div class=\"collapse navbar-collapse\" id=\"navbarNav\">\n      <ul class=\"navbar-nav me-auto mb-2 mb-lg-0\">\n        <li class=\"nav-item\">\n          <a\n            class=\"nav-link\"\n            routerLink=\"/\"\n            routerLinkActive=\"active\"\n            [routerLinkActiveOptions]=\"{ exact: true }\"\n          >\n            Home\n          </a>\n        </li>\n        <li class=\"nav-item\">\n          <a class=\"nav-link\" routerLink=\"/about\" routerLinkActive=\"active\">About Us</a>\n        </li>\n        <li class=\"nav-item\">\n          <a class=\"nav-link\" routerLink=\"/contact\" routerLinkActive=\"active\">Contact Us</a>\n        </li>\n      </ul>\n    </div>\n  </div>\n</nav>\n","<footer class=\"bg-dark text-white text-center p-4\">\n  <h4>Nexora Digital</h4>\n  <p>Providing Smart Technology Solutions</p>\n  <p>© 2026 Nexora Digital. All Rights Reserved.</p>\n</footer>\n","<app-navbar></app-navbar>\n\n<router-outlet></router-outlet>\n\n<app-footer></app-footer>\n","import { Routes } from '@angular/router';\n\nexport const routes: Routes = [\n    {\n        path: '',\n        loadComponent: () => import('./home/home').then((m) => m.Home),\n    },\n    {   \n        path: 'about',\n        loadComponent: () => import('./about/about').then((m) => m.About),\n    },\n    {\n        path: 'contact',\n        loadComponent: () => import('./contact/contact').then((m) => m.Contact),\n    }\n];\n"],"file":"/src/app/app.spec.ts"}
